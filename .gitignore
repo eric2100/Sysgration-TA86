@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+vehicle.local.h
+*.log
+*.bin
+__pycache__/
